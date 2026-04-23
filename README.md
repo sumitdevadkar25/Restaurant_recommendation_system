@@ -129,4 +129,4 @@ This project demonstrates how machine learning can be used to build a real-world
 
 ## 👨‍💻 Developed By
 
-**Vedant Tone**
+**Sumit Devadkar**
